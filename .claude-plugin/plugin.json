@@ -1,0 +1,24 @@
+{
+  "name": "code-refactor",
+  "version": "1.0.0",
+  "description": "Code smell detection and refactoring guidance for any codebase. Identifies bloaters, OOP abusers, change preventers, dispensables, and couplers — then recommends targeted refactoring techniques.",
+  "author": {
+    "name": "ak68a",
+    "email": ""
+  },
+  "repository": "https://github.com/ak68a/code-refactor-skill",
+  "license": "MIT",
+  "keywords": [
+    "code-smells",
+    "refactoring",
+    "code-quality",
+    "clean-code",
+    "bloaters",
+    "couplers",
+    "dispensables",
+    "best-practices"
+  ],
+  "skills": [
+    "./code-refactor-skill"
+  ]
+}

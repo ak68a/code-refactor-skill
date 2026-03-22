@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/marketplace/marketplace.schema.json",
+  "name": "code-refactor-skill",
+  "version": "1.0.0",
+  "owner": {
+    "name": "ak68a",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Code smell detection and refactoring guidance. Scans codebases for 22 known code smells across 5 categories and recommends targeted fixes."
+  },
+  "plugins": [
+    {
+      "name": "code-refactor",
+      "description": "Code smell detection and refactoring guidance for any codebase. Identifies bloaters, OOP abusers, change preventers, dispensables, and couplers — then recommends targeted refactoring techniques.",
+      "repository": "https://github.com/ak68a/code-refactor-skill",
+      "version": "1.0.0",
+      "author": {
+        "name": "ak68a",
+        "email": ""
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "code-smells",
+        "refactoring",
+        "code-quality",
+        "clean-code",
+        "bloaters",
+        "couplers"
+      ],
+      "tags": [
+        "code-smells",
+        "refactoring",
+        "code-quality",
+        "clean-code",
+        "bloaters",
+        "couplers"
+      ],
+      "source": "./",
+      "skills": [
+        "./code-refactor-skill"
+      ],
+      "strict": false
+    }
+  ]
+}
